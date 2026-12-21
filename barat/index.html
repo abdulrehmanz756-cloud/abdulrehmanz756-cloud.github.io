@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Aiza & Ahmed – Barat, 15 January 2027">
+<meta property="og:description" content="You are cordially invited. Tap to open the invitation.">
+<title>Aiza and Ahmed's Barat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=Pinyon+Script&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3ead8;--card:#fdf9f0;--ink:#3f2d1a;--soft:#7a6247;--gold:#b98a2e;--gold2:#e8c871;--rose:#d98f98;--sage:#8fa77e}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Cormorant Garamond',Georgia,serif;overflow-x:clip}
+.g{background:linear-gradient(180deg,#9c6d1c,#e9c86a 45%,#a87420);-webkit-background-clip:text;background-clip:text;color:transparent}
+main{min-height:100%;display:grid;place-items:center;padding-block:24px;padding-left:max(4vw,12px,env(safe-area-inset-left,0px));padding-right:max(4vw,12px,env(safe-area-inset-right,0px));background:radial-gradient(circle at 50% 30%,#fbf4e6,#efe2c8)}
+.card{position:relative;width:min(560px,100%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Crect width='28' height='28' fill='%23f1e2c4'/%3E%3Cpath d='M14 1L27 14L14 27L1 14Z' fill='none' stroke='%23c9a04a' stroke-width='1.2'/%3E%3Ccircle cx='14' cy='14' r='4' fill='none' stroke='%23c9a04a'/%3E%3C/svg%3E");padding-bottom:5%;border:10px solid transparent;border-image:linear-gradient(135deg,#a8761f,#f3d98b,#c8962f,#f0d27a,#9a6a18) 1;box-shadow:0 20px 50px #6b4a1a33;overflow:hidden}
+.arch{display:block;width:100%;height:auto}
+.in{position:relative;text-align:center;margin:-1px 10.7% 0;padding:0 6% 30px;background:var(--card);border:solid #c9952f;border-width:0 4px 4px}
+.bis{font:700 24px 'Amiri',serif}
+.par{font-size:22px;font-weight:700;font-style:italic;margin:6px 0 2px}
+.small{font-size:16px;color:var(--soft);margin:0}
+.name{font-size:clamp(40px,10vw,58px);font-weight:700;font-style:italic;line-height:1.05;margin:10px 0 0}
+.with{font-style:italic;color:var(--soft);margin:2px 0}
+.so{font-weight:600;font-style:italic;margin:4px 0 0}
+.ev{font:clamp(44px,11vw,60px)/1 'Pinyon Script',cursive;margin:18px 0 0}
+.date{font-weight:700;letter-spacing:.06em;font-size:19px;margin:10px 0 6px}
+.times{display:inline-grid;grid-template-columns:auto auto;gap:2px 18px;text-align:left;font-size:18px;font-weight:600}
+.times span:nth-child(even){text-align:right}
+.venue{font-size:24px;font-weight:700;margin:10px 0 4px}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0}
+.cd div{border:1px solid #d9b45e;background:#fffaf0;padding:8px 2px}
+.cd b{display:block;font-size:26px;line-height:1.1}
+.cd small{font-size:13px;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:8px 0 18px}
+a.b{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--gold);color:var(--ink);text-decoration:none;font-weight:700;font-size:16px;background:#fffaf0}
+a.b.p{background:linear-gradient(180deg,#d6a94a,#b98a2e);color:#fff;border-color:#a87420}
+a.b:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.rsvp h2{font:400 34px 'Pinyon Script',cursive;margin:6px 0 4px}
+.rsvp ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.rsvp li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 10px;border-top:1px dashed #d9b45e;padding-top:8px;font-size:17px;font-weight:600;text-align:left}
+.rsvp li a{min-height:40px;padding:0 12px;font-size:14px}
+.foot{font-size:14px;color:var(--soft);margin-top:16px}
+/* envelope */
+#env{position:fixed;inset:0;z-index:5;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#fbf1dc,#e6d2a8);cursor:pointer;border:0;width:100%;font:inherit;color:var(--ink);transition:opacity .9s,transform .9s}
+#env.gone{opacity:0;transform:scale(1.08);pointer-events:none}
+.envbox{position:relative;width:min(380px,82vw);aspect-ratio:1.45;background:#f4e6c7;border:2px solid #c9a04a;box-shadow:0 18px 40px #6b4a1a40}
+.envbox::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom right,transparent 49.6%,#d9bf86 50%,transparent 50.4%),linear-gradient(to bottom left,transparent 49.6%,#d9bf86 50%,transparent 50.4%)}
+.flap{position:absolute;left:0;right:0;top:0;height:58%;background:#ecd9b0;clip-path:polygon(0 0,100% 0,50% 100%);border-bottom:1px solid #c9a04a}
+.seal{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);width:86px;height:86px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d98f98,#9e3f4c);display:grid;place-items:center;color:#fbe9c4;font:30px 'Pinyon Script',cursive;box-shadow:0 4px 10px #0004}
+.tap{margin-top:22px;font-size:19px;font-style:italic;letter-spacing:.03em;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.45}}
+@media (max-width:480px){.in{padding:0 3% 24px}.date{font-size:17px}.par{font-size:20px}}
+@media (prefers-reduced-motion:reduce){#env{transition:none}.tap{animation:none}}
+</style>
+
+</head><body>
+<button id="env" type="button" aria-label="Open the invitation">
+ <div>
+  <div class="envbox"><div class="flap"></div><div class="seal">A&amp;A</div></div>
+  <p class="tap">Tap to open your invitation</p>
+ </div>
+</button>
+
+<main>
+ <article class="card">
+  <svg class="arch" viewBox="0 0 560 232" aria-hidden="true">
+   <defs>
+    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8761f"/><stop offset=".4" stop-color="#f3d98b"/><stop offset=".7" stop-color="#c8962f"/><stop offset="1" stop-color="#9a6a18"/></linearGradient>
+    <pattern id="jl" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#f1e2c4"/><path d="M14 1L27 14L14 27L1 14Z" fill="none" stroke="#c9a04a" stroke-width="1.2"/><circle cx="14" cy="14" r="4" fill="none" stroke="#c9a04a"/></pattern>
+    <g id="ln"><path d="M0 0V40" stroke="url(#gd)" stroke-width="1.5"/><path d="M-10 40H10L14 47H-14Z" fill="url(#gd)"/><path d="M-11 47H11L8 76H-8Z" fill="#fff4d6" stroke="url(#gd)" stroke-width="2"/><ellipse cy="61" rx="5" ry="8" fill="#ffd77a" opacity=".6"/><path d="M-10 76H10L0 88Z" fill="url(#gd)"/></g>
+    <g id="fl"><circle r="7" fill="#e3a3a8"/><circle r="4" fill="#d4858d"/><circle r="1.8" fill="#e9c86a"/></g>
+   </defs>
+   
+   <path d="M60 232V215C60 165 90 145 115 150C120 115 150 100 175 110C185 75 220 60 245 70C255 45 275 35 280 26C285 35 305 45 315 70C340 60 375 75 385 110C410 100 440 115 445 150C470 145 500 165 500 215V232" fill="#fdf9f0" stroke="#c9952f" stroke-width="5"/>
+   <use href="#ln" x="280" y="62"/><use href="#ln" x="215" y="92" transform="scale(1)"/><use href="#ln" x="345" y="92"/>
+   <path d="M117 152C140 180 128 205 150 228" stroke="#8fa77e" stroke-width="2.5" fill="none"/><path d="M443 152C420 180 432 205 410 228" stroke="#8fa77e" stroke-width="2.5" fill="none"/>
+   <use href="#fl" x="117" y="152"/><use href="#fl" x="136" y="192"/><use href="#fl" x="150" y="228"/><use href="#fl" x="443" y="152"/><use href="#fl" x="424" y="192"/><use href="#fl" x="410" y="228"/>
+  </svg>
+  <div class="in">
+   <div class="bis g" dir="rtl" lang="ar">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+   <p class="par g">Mr. &amp; Mrs. Abid Ansar Khan</p>
+   <p class="small">request the pleasure of your company at the wedding ceremony of their beloved daughter</p>
+   <p class="name g">Aiza Abid</p>
+   <p class="with">with</p>
+   <p class="name g" style="margin-top:0">Ahmed Talat</p>
+   <p class="so">S/o Mr. &amp; Mrs. Talat</p>
+
+   <p class="ev g">Barat</p>
+   <p class="small"><i>(In Sha Allah)</i></p>
+   <p class="date">FRIDAY, 15 JANUARY 2027</p>
+   <div class="times"><span>Arrival of Barat</span><span>7:00 PM</span><span>Dinner</span><span>9:00 PM</span></div>
+   <p class="small" style="margin-top:12px"><i>Venue</i></p>
+   <p class="venue g">Kingswood Event Complex</p>
+
+   <div class="cd" id="cd" aria-live="polite">
+    <div><b id="d">–</b><small>days</small></div><div><b id="h">–</b><small>hours</small></div><div><b id="m">–</b><small>minutes</small></div><div><b id="s">–</b><small>seconds</small></div>
+   </div>
+
+   <div class="btns">
+    <a class="b p" id="map" href="https://maps.app.goo.gl/tHPK5vc86NWuDxrW7?g_st=iw" target="_blank" rel="noopener">Open location</a>
+    <a class="b" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Barat%20%E2%80%93%20Aiza%20%26%20Ahmed&amp;dates=20270115T140000Z/20270115T180000Z&amp;location=Kingswood%20Event%20Complex&amp;details=Arrival%20of%20Barat%207%3A00%20PM%2C%20Dinner%209%3A00%20PM" target="_blank" rel="noopener">Add to calendar</a>
+   </div>
+
+   <section class="rsvp">
+    <h2 class="g">RSVP</h2>
+    <ul id="rs"></ul>
+   </section>
+   <p class="foot">Your presence will make our happiness complete.</p>
+  </div>
+ </article>
+</main>
+
+<script>
+{
+ const env=document.getElementById('env');
+ env.addEventListener('click',()=>{env.classList.add('gone');setTimeout(()=>env.hidden=true,950)});
+ const people=[['Abid Ansar','0300-8499707'],['Abdul Rehman','0323-4065305'],['Manan','0323-8437002']];
+ const msg=encodeURIComponent("Assalam o Alaikum! In Sha Allah I will attend Aiza & Ahmed's Barat on Friday, 15 January 2027.");
+ document.getElementById('rs').innerHTML=people.map(([n,p])=>`<li><span>${n} · ${p}</span><a class="b" href="https://wa.me/92${p.replace(/\D/g,'').slice(1)}?text=${msg}" target="_blank" rel="noopener">WhatsApp</a></li>`).join('');
+ const t=Date.parse('2027-01-15T19:00:00+05:00');
+ const el=id=>document.getElementById(id);
+ const tick=()=>{let x=Math.max(0,t-Date.now())/1000;
+  if(x<=0){document.getElementById('cd').innerHTML='<div style="grid-column:1/-1"><b>Today is the day!</b></div>';clearInterval(iv);return}
+  el('d').textContent=Math.floor(x/86400);el('h').textContent=Math.floor(x%86400/3600);el('m').textContent=Math.floor(x%3600/60);el('s').textContent=Math.floor(x%60)};
+ const iv=setInterval(tick,1000);tick();
+}
+</script>
+
+</body></html>
